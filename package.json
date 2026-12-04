@@ -44,7 +44,7 @@
     "colors": "^1.4.0",
     "commander": "^9.4.0",
     "loader-utils": "^1.4.2",
-    "openai": "^3.2.1",
+    "openai": "^4.0.0",
     "ora": "^5.4.1",
     "path": "^0.12.7"
   },
